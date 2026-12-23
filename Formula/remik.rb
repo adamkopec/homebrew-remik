@@ -1,8 +1,8 @@
 class Remik < Formula
   desc "Polish variant of Rummy, played in the terminal"
   homepage "https://github.com/adamkopec/homebrew-remik"
-  url "https://github.com/adamkopec/homebrew-remik/releases/download/0.6/remik-0.6.tar.gz"
-  sha256 "1ada1abb7d5b8a33379e0893493a3647e968513b686b8bef95f7afea1de42949"
+  url "https://github.com/adamkopec/homebrew-remik/releases/download/0.7/remik-0.7.tar.gz"
+  sha256 "cb7fcf7dcd1b231db17efb63b30db59fc1953095e59f780e4b7c2ce0f2558361"
 
   depends_on arch: :arm64
   depends_on macos: :ventura
